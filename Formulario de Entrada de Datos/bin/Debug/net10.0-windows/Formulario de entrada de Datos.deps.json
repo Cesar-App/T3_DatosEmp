@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Formulario de entrada de Datos/1.0.0": {
+        "runtime": {
+          "Formulario de entrada de Datos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Formulario de entrada de Datos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
